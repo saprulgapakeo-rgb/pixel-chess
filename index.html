@@ -16913,16 +16913,6 @@ if (document.readyState === 'loading') {
 } else {
   App.init();
 }
-   
-<script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("/pixel-chess/sw.js")
-      .then(() => console.log("Pixel Chess PWA aktif!"))
-      .catch((error) => console.error("PWA error:", error));
-  });
-}
-</script>
 
 </script>
 </body>
