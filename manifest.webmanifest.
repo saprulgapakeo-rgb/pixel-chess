@@ -1,0 +1,27 @@
+
+{
+  "id": "/pixel-chess/",
+  "name": "KayuCatur - Pixel Chess",
+  "short_name": "Pixel Chess",
+  "description": "Game catur pixel art untuk dimainkan kapan saja.",
+  "start_url": "/pixel-chess/",
+  "scope": "/pixel-chess/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#171717",
+  "theme_color": "#171717",
+  "icons": [
+    {
+      "src": "/pixel-chess/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pixel-chess/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
