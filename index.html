@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html lang="id" data-kayu-theme="nusantara" data-kayu-view="home">
 <head>
+   
+<link rel="manifest" href="/pixel-chess/manifest.webmanifest">
+
+<meta name="theme-color" content="#171717">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pixel Chess">
+
+<link rel="apple-touch-icon" href="/pixel-chess/icons/icon-192.png">
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>KayuCatur — Pixel Art Chess</title>
@@ -16903,6 +16913,16 @@ if (document.readyState === 'loading') {
 } else {
   App.init();
 }
+   
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/pixel-chess/sw.js")
+      .then(() => console.log("Pixel Chess PWA aktif!"))
+      .catch((error) => console.error("PWA error:", error));
+  });
+}
+</script>
 
 </script>
 </body>
