@@ -16915,5 +16915,25 @@ if (document.readyState === 'loading') {
 }
 
 </script>
+   
+</script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/pixel-chess/sw.js")
+      .then((registration) => {
+        console.log("Pixel Chess PWA aktif!", registration.scope);
+      })
+      .catch((error) => {
+        console.error("PWA gagal:", error);
+      });
+  });
+}
+</script>
+
+</body>
+</html>
+
 </body>
 </html>
